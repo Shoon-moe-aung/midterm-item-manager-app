@@ -1,0 +1,114 @@
+:root {
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  
+  #page {
+    padding-left: 20px; /* header alignment like photo */
+    padding-top: 14px;
+  }
+  
+  #h1 {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0 0 8px 0;
+  }
+  
+  /* table */
+  .item-table {
+    width: 960px;          /* similar width in screenshot */
+    max-width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    border-top: 1px solid #000;
+    border-bottom: 1px solid #000;
+  }
+  
+  .item-table th,
+  .item-table td {
+    border-bottom: 1px solid #000;
+    padding: 3px 8px;
+    font-size: 12px;
+    line-height: 1.1;
+  }
+  
+  .item-table th {
+    font-weight: 700;
+  }
+  
+  .col-id {
+    width: 55px;
+  }
+  
+  .col-name {
+    width: 420px;
+  }
+  
+  .col-category {
+    width: 140px;
+    text-align: center;
+  }
+  
+  .col-price {
+    width: 120px;
+    text-align: center;
+  }
+  
+  .col-action {
+    width: 120px;
+    text-align: center;
+  }
+  
+  /* inputs in form row */
+  .input,
+  .select {
+    width: 100%;
+    height: 18px;
+    font-size: 12px;
+    border: 1px solid #888;
+    outline: none;
+    padding: 0 4px;
+  }
+  
+  .select {
+    padding: 0 2px;
+  }
+  
+  .add-btn {
+    height: 18px;
+    font-size: 11px;
+    padding: 0 8px;
+    background: #4a6ea9;
+    color: #fff;
+    border: 1px solid #2f4d82;
+    cursor: pointer;
+  }
+  
+  .add-btn:hover {
+    filter: brightness(0.95);
+  }
+  
+  .icon-btn {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    padding: 0;
+  }
+  
+  .delete-icon {
+    width: 14px;
+    height: 14px;
+    vertical-align: middle;
+  }
+  
+  .cat-icon {
+    width: 14px;
+    height: 14px;
+    vertical-align: middle;
+  }
+  
+  /* error message below table */
+  #error-message {
+    margin-top: 6px;
+    font-size: 11px;
+    color: red;
+  }
